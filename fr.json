@@ -242,7 +242,18 @@
         },
         "validation": {
             "attemptsRemaining": "Code incorrect. Veuillez réessayer, {{remaining}} tentatives restantes.",
-            "failed": "La vérification à échoué"
+            "failed": "La vérification à échoué",
+            "tooManyAttempts": "Trop de codes incorrectes.\nCe QR code a été annulé\net n'a pas été activé.\nGénérez un nouveau QR code pour réessayez.",
+            "descriptionHeader": "Saisissez le code affiché dans l'application mobile",
+            "description": "Un appareil a demandé l'accès avec ce QR code. Vérifiez les détails ci-dessous et saisissez le code affiché sur l'appareil.",
+            "requestReceived": "Demande reçue",
+            "ipAddress": "Adresse IP",
+            "location": "Emplacement",
+            "requestedAt": "Demandé le",
+            "deviceToken": "Token de l'appareil",
+            "detailsWarning": "Si ces informations ne vous concernent pas, fermez cette boîte de dialogue : la demande d'association sera annulée.",
+            "expired": "La demande a expiré. Générez un nouveau QR code pour réessayer.",
+            "timeLeft": "Temps restant :"
         }
     }
 }
